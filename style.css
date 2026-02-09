@@ -1,0 +1,182 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* Navbar */
+.navbar{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px 40px;
+    background:#0a0a0a;
+    color:#fff;
+}
+
+.logo{
+    font-size:26px;
+    font-weight:bold;
+    color:#00f0ff;
+}
+
+.navbar ul{
+    list-style:none;
+    display:flex;
+    gap:25px;
+}
+
+.navbar a{
+    text-decoration:none;
+    color:white;
+    font-weight:600;
+}
+
+/* Hero */
+.hero{
+    height:90vh;
+    background:linear-gradient(rgba(0,0,0,0.7),rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/featured/?electric-car") center/cover no-repeat;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    text-align:center;
+    color:white;
+    padding:20px;
+}
+
+.hero h1{
+    font-size:3rem;
+}
+
+.hero p{
+    margin:15px 0;
+    font-size:1.2rem;
+    color:#00f0ff;
+}
+
+.hero button{
+    padding:12px 35px;
+    border:none;
+    background:#00f0ff;
+    color:black;
+    font-size:1rem;
+    border-radius:30px;
+    cursor:pointer;
+}
+
+/* Products */
+.products{
+    padding:70px 40px;
+    text-align:center;
+}
+
+.product-grid{
+    display:grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap:25px;
+    margin-top:40px;
+}
+
+.product-card{
+    background:#f5f5f5;
+    border-radius:15px;
+    overflow:hidden;
+    transition:0.3s;
+}
+
+.product-card:hover{
+    transform:translateY(-10px);
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+}
+
+.product-card img{
+    width:100%;
+    height:200px;
+    object-fit:cover;
+}
+
+.product-card h3{
+    margin-top:15px;
+}
+
+.product-card p{
+    padding-bottom:15px;
+    color:#555;
+}
+
+/* About */
+.about{
+    padding:60px 40px;
+    background:#0a0a0a;
+    color:white;
+    text-align:center;
+}
+
+/* Contact */
+.contact{
+    padding:60px 40px;
+    text-align:center;
+}
+
+.contact form{
+    max-width:450px;
+    margin:auto;
+    display:flex;
+    flex-direction:column;
+    gap:15px;
+}
+
+.contact input,.contact textarea{
+    padding:12px;
+    border:1px solid #ccc;
+    border-radius:5px;
+}
+
+.contact button{
+    padding:12px;
+    background:#00f0ff;
+    border:none;
+    font-weight:bold;
+    cursor:pointer;
+}
+
+/* Footer */
+footer{
+    background:#000;
+    color:white;
+    text-align:center;
+    padding:15px;
+}
+
+/* Responsive */
+@media (max-width: 1024px){
+    .product-grid{
+        grid-template-columns: repeat(2, 1fr);
+    }
+    .hero h1{
+        font-size:2.3rem;
+    }
+}
+
+@media (max-width: 600px){
+    .navbar{
+        flex-direction:column;
+        gap:10px;
+    }
+
+    .navbar ul{
+        flex-direction:column;
+        align-items:center;
+    }
+
+    .product-grid{
+        grid-template-columns: 1fr;
+    }
+
+    .hero h1{
+        font-size:1.8rem;
+    }
+}
